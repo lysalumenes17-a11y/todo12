@@ -1,0 +1,28 @@
+.todo{
+    background-color: rgb(210, 223, 252);
+    height: 600px;
+      
+}
+.todo1{
+  display: flex;
+     justify-content: space-between;
+}
+.todo2{
+    width: 70%;
+    max-width: 500px;
+    margin: 5px auto;
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px 20px;
+    box-shadow: 0 10px 20px;
+}
+.todo3{
+       width: 70%;
+    max-width: 500px;
+    margin: 5px auto;
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px 20px;
+    box-shadow: 0 10px 20px;
+    
+}
